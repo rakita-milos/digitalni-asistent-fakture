@@ -11,8 +11,10 @@ postoji; web Sentry instrumentacija (T12-4) i generički SMS HTTP adapter (T12-6
 **Sprint 12B (23. 11.) je završen:** javne pravne stranice, CI job za AAB, staging smoke skripta,
 Play screenshotovi i osvježen audit. **G14 priprema je završena 23. 11.** (alati za status i sedmični
 izvještaj, onboarding/NPS/trijaža/exit dokumenti; popravljena `metrics:platform` skripta), ali
-**pilot nije počeo** — čeka G12/G13. Sledeće: **G12** — Sentry DSN, R2, SMS, staging, restore i
-matrica na 3 uređaja; dokazni paket: `docs/G12_EVIDENCE_PACK.md`. Plan: `PLAN_DALJEG_RADA_v3.md`.
+**pilot nije počeo** — čeka G12/G13. Po pravilu klizanja (28. 11., nalozi nisu stigli do 27. 11.):
+**G12 7.12., G13 14.12., pilot 15.12.–12.1., G14 18.1.2027.** Sledeće: **G12** — Sentry DSN, R2, SMS,
+staging, restore i matrica na 3 uređaja; dokazni paket: `docs/G12_EVIDENCE_PACK.md`.
+Plan: `PLAN_DALJEG_RADA_v3.md`.
 
 ### Sprint 12 — release engineering (2026-11-16, u toku)
 
@@ -226,8 +228,9 @@ Cilj: kapija se izvršava bez improvizacije kad nalozi i telefoni stignu.
       za sve korisnike). 4 testa + provjera u `staging:check`.
 - [x] **Sigurnosni headeri weba (27. 11.)** — `next.config.ts`: `nosniff`, `X-Frame-Options: DENY`,
       `Referrer-Policy`, `Permissions-Policy`, HSTS u produkciji; novi Playwright test.
-- [ ] **Odluka o klizanju (27. 11.)** — nalozi nisu stigli do 9:30; ako ne stignu do kraja dana,
-      po planu §9: **G12 7.12., G13 14.12., pilot 15.12.–12.1., G14 18.1.2027.**
+- [x] **Klizanje primijenjeno (28. 11.)** — nalozi nisu stigli do 27. 11.; po planu §9 novi baseline:
+      **G12 7.12., G13 14.12., pilot 15.12.–12.1., G14 18.1.2027.** Ako nalozi ne uđu do **4.12.**,
+      pilot ide na januar, a G14 na februar.
 - [ ] **DA_API_URL za uređaje** — treba staging ili LAN URL prije matrice; bez njega G12 stavka 3 pada.
 - [ ] **G12 izvršenje** — čeka Sentry, R2, SMS, staging, keystore i 3 telefona; `preflight` **5/12**
       (5/13 sa `--devices`).

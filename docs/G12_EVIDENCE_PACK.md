@@ -5,8 +5,8 @@
 > Pravilo: **bez dokaza nema ✅**. Ovo je jedini izvor za G12 pregled — prazno polje znači
 > „nije dokazano“, ne „urađeno“. Dokazi se poslije upisuju i u `PROGRESS.md`.
 
-**Stanje 26. 11. 2026: 2/8.** Ispunjeni su CI i APK (RC4 pipeline proizvodi i standalone release
-APK); ostalih šest čeka naloge i uređaje.
+**Stanje 28. 11. 2026: 2/8, rok G12 7.12.** Ispunjeni su CI i APK (RC5 pipeline proizvodi i
+standalone release APK); ostalih šest čeka naloge i uređaje.
 `pnpm release:preflight` (bez `--devices`) daje **5/12**; sa telefonima **5/13**.
 
 ## 1. Tabela kapije

@@ -234,6 +234,10 @@ pomjera na januar i G14 na februar — bolje nego pilot u praznicima.
 primjenjuje se pravilo: **G12 7.12., G13 14.12., pilot 15.12.–12.1., G14 18.1.2027.** Kod je spreman:
 Docker image i compose, backup/restore, AAB pipeline, preflight i dnevni backup workflow.
 
+**Status 28.11.2026 (primijenjeno klizanje):** nalozi nisu stigli do 27.11., pa je novi baseline
+**G12 7.12., G13 14.12., pilot 15.12.–12.1., G14 18.1.2027.** Ako nalozi ne uđu do **4.12.**, pilot
+se pomjera na januar, a G14 na februar. Kod je i dalje spreman; preflight **5/12** (bez `--devices`).
+
 ## 10. Tvoje akcije — po rokovima
 
 | # | Akcija | Zašto | Rok |
