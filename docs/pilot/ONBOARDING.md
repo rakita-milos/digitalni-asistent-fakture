@@ -77,7 +77,7 @@ Ovo je **ključna metrika** („izda račun bez pomoći“).
 
 ## 7. E-mail poslije poziva (šablon)
 
-> **Predmet:** Digitalni Asistent — tvoj prvi račun i šta dalje
+> **Predmet:** Naplatko — tvoj prvi račun i šta dalje
 >
 > Zdravo,
 >

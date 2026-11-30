@@ -23,7 +23,7 @@ keytool -genkeypair -v \
   -keystore digitalni-asistent-release.keystore \
   -alias digitalni \
   -keyalg RSA -keysize 4096 -validity 10000 \
-  -dname "CN=Digitalni Asistent, O=<firma>, C=BA"
+  -dname "CN=Naplatko, O=<firma>, C=BA"
 ```
 
 - Lozinke: minimum 20 znakova, različite za keystore i ključ; u password manager.

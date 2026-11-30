@@ -268,9 +268,9 @@ Ako odluka ne dođe do roka, primjenjuje se default i ne blokira sprint.
 |---|---|---|---|---|
 | 1 | Kredit pri preplati (S11-2b) | polje na `customers` / credit ledger / odbijanje | **odbijanje** (kao sada) za pilot | 1.12. |
 | 2 | Promjena e-maila bez verifikacije | ostaje uz lozinku / kod | **ostaje** za MVP | 1.12. |
-| 3 | Play package name | `com.digitalniasistent` / brend | **`com.digitalniasistent`** | 1.12. |
+| 3 | Play package name | `com.digitalniasistent` / brend | **`ba.naplatko.app`** (odlučeno 30. 11.) | 1.12. |
 | 4 | SMS provajder | domaći / regionalni | **prvi sa sender ID-om i najnižom cijenom po SMS-u** | 26.11. |
-| 5 | Brend / ime | finalno / radno | **„Digitalni Asistent“** + placeholder ikona | 1.12. |
+| 5 | Brend / ime | finalno / radno | **„Naplatko“** (odlučeno 30. 11.) + placeholder ikona | 1.12. |
 | 6 | Veličina pilota | 5–15 / 12–15 | **12–15** ako je lični Play nalog, inače 8–15 | 5.12. |
 | 7 | Web push / notifikacije | — | **odgođeno** (anti-scope) | — |
 

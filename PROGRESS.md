@@ -708,7 +708,7 @@ Cilj: pripremiti sve što ne traži korisnike. **Start pilota je blokiran** dok 
 - **Setup završen** — `setup_completed_at` postoji (S11-7), ali signal je best-effort:
   ako je telefon offline pri završetku, događaj se ne pošalje (proxy u `metrics:platform` ostaje).
 - **Kredit kupca pri preplati** — nema polja/tabele u §5.
-- **R2 kredencijali**, **JIB checksum**, **brend** (`com.digitalniasistent` privremeno).
+- **R2 kredencijali**, **JIB checksum**, **brend** (odluka: **Naplatko**, `ba.naplatko.app` — vidi `docs/BRAND.md`).
 - **OTP namjena**, **role/status vrijednosti**, **M-02 napredak**, **`POST /auth/logout`**.
 - **Biometrija** — ponašanje na uređajima bez biometrije i poslije promjene otiska (Keychain
   `BIOMETRY_ANY` invalidacija) potvrditi na fizičkim uređajima u S10-2.

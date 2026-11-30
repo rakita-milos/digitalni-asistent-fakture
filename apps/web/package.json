@@ -2,7 +2,7 @@
   "name": "web",
   "version": "0.0.0",
   "private": true,
-  "description": "Digitalni Asistent — Next.js (App Router) web aplikacija",
+  "description": "Naplatko — Next.js (App Router) web aplikacija",
   "scripts": {
     "dev": "next dev -p 3000",
     "build": "next build",

@@ -39,7 +39,7 @@ async function bootstrap(): Promise<void> {
   });
 
   const swaggerConfig = new DocumentBuilder()
-    .setTitle('Digitalni Asistent API')
+    .setTitle('Naplatko API')
     .setDescription('REST API — rute i pravila iz MASTER PROMPT-a §6')
     .setVersion('0.2.0')
     .addBearerAuth()

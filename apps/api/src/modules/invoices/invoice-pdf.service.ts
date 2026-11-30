@@ -57,7 +57,7 @@ export class InvoicePdfService {
     const doc = new PDFDocument({
       size: 'A4',
       margin: 48,
-      info: { Title: `Racun ${invoice.number}`, Creator: 'Digitalni Asistent' },
+      info: { Title: `Racun ${invoice.number}`, Creator: 'Naplatko' },
     });
 
     const chunks: Buffer[] = [];

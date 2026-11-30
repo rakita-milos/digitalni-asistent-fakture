@@ -16,7 +16,7 @@ Ne pitati ranije od 7 dana — korisnik još nije izdao dovoljno računa da ima 
 
 **NPS (obavezno):**
 
-> Koliko je vjerovatno da ćeš preporučiti Digitalni Asistent kolegi koji vodi sličnu firmu?
+> Koliko je vjerovatno da ćeš preporučiti Naplatko kolegi koji vodi sličnu firmu?
 > (0 = nikako, 10 = sigurno)
 
 **Otvorena (obavezno):**

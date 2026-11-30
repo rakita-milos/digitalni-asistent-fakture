@@ -620,7 +620,7 @@ Zadnji zeleni run: [#23](https://github.com/rakita-milos/digitalni-asistent-fakt
 - **Biometrija (M-01)** — kod i testovi postoje, ali prompt nije verifikovan na fizičkom uređaju
   (nema APK-a); potvrditi na 3 uređaja u S10-2 (otključavanje, otkazivanje, uređaj bez biometrije).
 - **JIB checksum**, **role/status vrijednosti**, **numeracija format** — potvrditi sa računovođom.
-- **Play/brend** — package name `com.digitalniasistent` je privremen.
+- **Play/brend** — ime **Naplatko**, package name `ba.naplatko.app` (odluka 30. 11. 2026.; vidi [`docs/BRAND.md`](docs/BRAND.md)).
 
 ## Troubleshooting
 

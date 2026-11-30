@@ -47,7 +47,7 @@ const envSchema = z.object({
   SMS_HTTP_TIMEOUT_MS: z.coerce.number().int().min(1000).max(15000).default(5000),
   /// E-mail: 'log' u razvoju (link se ispiše u log); pravi provajder u Sprintu 10.
   MAIL_PROVIDER: z.string().default('log'),
-  MAIL_FROM: z.string().default('Digitalni Asistent <no-reply@digitalni-asistent.ba>'),
+  MAIL_FROM: z.string().default('Naplatko <no-reply@naplatko.ba>'),
   /// Bazni URL web aplikacije — koristi se za linkove u e-mailovima.
   WEB_APP_URL: z.string().url().default('http://localhost:3000'),
   /// Reset lozinke: token važi 30 min, jednokratan je (§21.2).

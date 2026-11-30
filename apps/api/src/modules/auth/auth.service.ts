@@ -224,7 +224,7 @@ export class AuthService {
     await this.redis.setWithTtl(otpKey(phone), payload, env.OTP_TTL_SECONDS);
     await this.sms.send(
       phone,
-      `Digitalni Asistent — vaš kod je ${code}. Vrijedi ${Math.round(env.OTP_TTL_SECONDS / 60)} min.`,
+      `Naplatko — vaš kod je ${code}. Vrijedi ${Math.round(env.OTP_TTL_SECONDS / 60)} min.`,
     );
     return { sent: true };
   }
@@ -275,11 +275,11 @@ export class AuthService {
       try {
         await this.email.send({
           to: user.email,
-          subject: 'Reset lozinke — Digitalni Asistent',
+          subject: 'Reset lozinke — Naplatko',
           text: [
             'Zdravo,',
             '',
-            'Zatražili ste reset lozinke za Digitalni Asistent.',
+            'Zatražili ste reset lozinke za Naplatko.',
             `Link vrijedi ${minutes} min i može se iskoristiti samo jednom:`,
             link,
             '',
@@ -287,7 +287,7 @@ export class AuthService {
           ].join('\n'),
           html: [
             '<p>Zdravo,</p>',
-            '<p>Zatražili ste reset lozinke za Digitalni Asistent.</p>',
+            '<p>Zatražili ste reset lozinke za Naplatko.</p>',
             `<p><a href="${link}">Postavite novu lozinku</a> — link vrijedi ${minutes} min i može se iskoristiti samo jednom.</p>`,
             '<p>Ako niste zatražili reset, ignorišite ovu poruku.</p>',
           ].join(''),

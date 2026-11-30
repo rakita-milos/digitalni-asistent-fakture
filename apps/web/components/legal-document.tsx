@@ -38,7 +38,7 @@ function Section({ section }: { section: LegalSection }): ReactNode {
 export function LegalDocument({ title, intro, sections }: LegalDocumentProps): ReactNode {
   return (
     <article className="rounded-[var(--radius-card)] bg-white p-6 shadow-sm ring-1 ring-black/5 sm:p-8">
-      <p className="text-sm font-medium tracking-wide text-primary uppercase">Digitalni Asistent</p>
+      <p className="text-sm font-medium tracking-wide text-primary uppercase">Naplatko</p>
       <h1 className="mt-2 text-2xl font-semibold text-foreground">{title}</h1>
       <p className="mt-1 text-sm text-foreground/60">
         Verzija {LEGAL_VERSION} ·{' '}

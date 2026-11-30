@@ -1,4 +1,4 @@
-package com.digitalniasistent
+package ba.naplatko.app
 
 import android.app.Application
 import com.facebook.react.PackageList

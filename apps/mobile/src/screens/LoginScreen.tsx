@@ -65,7 +65,7 @@ export function LoginScreen() {
       behavior={Platform.OS === 'ios' ? 'padding' : undefined}
     >
       <View style={styles.card}>
-        <Text style={styles.title}>Digitalni Asistent</Text>
+        <Text style={styles.title}>Naplatko</Text>
         <Text style={styles.subtitle}>Prijava</Text>
 
         <Text style={styles.label}>Email ili telefon</Text>

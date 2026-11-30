@@ -11,7 +11,7 @@ const SERVICE = 'digitalni-asistent.biometric';
 
 const PROMPT = {
   title: 'Prijava biometrijom',
-  subtitle: 'Digitalni Asistent',
+  subtitle: 'Naplatko',
   description: 'Potvrdite identitet otiskom prsta ili licem.',
   cancel: 'Odustani',
 };

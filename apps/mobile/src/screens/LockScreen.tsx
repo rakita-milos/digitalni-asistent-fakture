@@ -25,7 +25,7 @@ export function LockScreen() {
   return (
     <View style={styles.container}>
       <View style={styles.card}>
-        <Text style={styles.title}>Digitalni Asistent</Text>
+        <Text style={styles.title}>Naplatko</Text>
         <Text style={styles.subtitle}>Aplikacija je zaključana</Text>
         <Text style={styles.hint}>
           Potvrdite identitet biometrijom da nastavite sa radom.

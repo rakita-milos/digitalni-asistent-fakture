@@ -7,7 +7,7 @@
 
 ## App name (≤ 30)
 
-Digitalni Asistent
+Naplatko
 
 ## Short description (≤ 80)
 
@@ -15,7 +15,7 @@ Invoices, quotes and payments for craftsmen and micro-businesses — fast, offli
 
 ## Full description (≤ 4000)
 
-> Digitalni Asistent is an invoicing and receivables app built for craftsmen and small
+> Naplatko is an invoicing and receivables app built for craftsmen and small
 > businesses in Bosnia and Herzegovina.
 >
 > **Issue an invoice in under 30 seconds.** Pick a customer, add line items, quantity, price,

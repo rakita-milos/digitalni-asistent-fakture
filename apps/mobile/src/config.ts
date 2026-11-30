@@ -9,7 +9,7 @@ import appConfig from './app-config.json';
  */
 const DEV_HOST = Platform.OS === 'android' ? '10.0.2.2' : 'localhost';
 const DEV_API_URL = `http://${DEV_HOST}:3001`;
-const DEFAULT_WEB_URL = 'https://digitalni-asistent.ba';
+const DEFAULT_WEB_URL = 'https://naplatko.ba';
 
 /** Uklanja završne kose crte i prazan string zamjenjuje podrazumijevanom vrijednošću. */
 export function normalizeUrl(value: string | undefined, fallback: string): string {

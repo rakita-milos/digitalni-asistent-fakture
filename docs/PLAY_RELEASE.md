@@ -7,8 +7,8 @@
 
 | Odluka | Trenutno | Šta treba |
 |---|---|---|
-| **Package name** | `com.digitalniasistent` (privremen) | finalno ime brenda **prije** prvog AAB-a; poslije objave se ne mijenja |
-| **Ime aplikacije** | Digitalni Asistent | potvrditi da nije zauzeto + domen |
+| **Package name** | **`ba.naplatko.app`** (odluka 30. 11. 2026.) | zaključan; poslije objave se ne mijenja — vidi [`BRAND.md`](BRAND.md) |
+| **Ime aplikacije** | **Naplatko** (odluka 30. 11. 2026.) | `naplatko.ba` + `naplatko.com` + `@naplatko`; vidi [`BRAND.md`](BRAND.md) |
 | **Developer account** | nema | Play Console (25 $ jednokratno); lični vs organizacioni |
 | **Signing key** | debug keystore | release keystore (čuvati zauvek; izgubljen = nova aplikacija) |
 | **Privacy/ToS URL** | draft | objavljeni na domenu (obavezno za Play) |
@@ -56,16 +56,17 @@ Job se pokreće ručno (Actions → *Run workflow*, `allow_debug_signing=false`)
 
 ## 3. Store listing (tekst draft)
 
-- **Naziv (≤ 30):** Digitalni Asistent
-- **Kratki opis (≤ 80):** Fakture, predračuni i naplata za majstore i mikro-firme — brzo i offline.
+- **Naziv (≤ 30):** Naplatko — fakture i naplata (28)
+- **Kratki opis (≤ 80):** Fakture, predračuni i naplata za majstore i male firme — brzo, i bez interneta. (79)
 - **Puni opis (≤ 4000):** vidi dolje.
 - **Kategorija:** Business
 - **Kontakt e-mail:** podrška@<domen>
+- **Bosanski listing (default):** [`PLAY_LISTING.bs.md`](PLAY_LISTING.bs.md)
 - **Engleska varijanta listinga:** [`PLAY_LISTING.en.md`](PLAY_LISTING.en.md) (opciona, druga jezička verzija)
 
 ### Puni opis (draft)
 
-> Digitalni Asistent je aplikacija za fakturisanje i naplatu namijenjena majstorima i mikro-firmama.
+> Naplatko je aplikacija za fakturisanje i naplatu namijenjena majstorima i mikro-firmama.
 >
 > **Brzo izdavanje računa.** Napravite fakturu za manje od 30 sekundi: izaberite kupca, dodajte
 > stavke, PDV i popust — obračun je automatski.

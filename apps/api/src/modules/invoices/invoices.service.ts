@@ -286,12 +286,12 @@ export class InvoicesService {
           '',
           `u prilogu je faktura ${invoice.number} na ${amount}.`,
           '',
-          'Digitalni Asistent',
+          'Naplatko',
         ].join('\n'),
         html: [
           '<p>Poštovani,</p>',
           `<p>u prilogu je faktura <strong>${invoice.number}</strong> na ${amount}.</p>`,
-          '<p>Digitalni Asistent</p>',
+          '<p>Naplatko</p>',
         ].join(''),
         attachments: [
           {
@@ -305,7 +305,7 @@ export class InvoicesService {
       const minutes = Math.round(linkTtlSeconds / 60);
       await this.sms.send(
         recipient,
-        `Digitalni Asistent: faktura ${invoice.number} na ${amount}. PDF: ${link} (link važi ${minutes} min)`,
+        `Naplatko: faktura ${invoice.number} na ${amount}. PDF: ${link} (link važi ${minutes} min)`,
       );
     }
 

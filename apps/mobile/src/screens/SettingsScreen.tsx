@@ -240,7 +240,7 @@ export function SettingsScreen({ navigation }: Props) {
         </Pressable>
       </View>
 
-      <Text style={styles.version}>Digitalni Asistent · MVP 1.0.0</Text>
+      <Text style={styles.version}>Naplatko · MVP 1.0.0</Text>
     </ScrollView>
   );
 }

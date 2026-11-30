@@ -12,7 +12,7 @@ export default async function ResetPasswordPage({
   return (
     <main className="flex min-h-screen items-center justify-center p-6">
       <section className="w-full max-w-md rounded-[var(--radius-card)] bg-white p-8 shadow-sm ring-1 ring-black/5">
-        <p className="text-sm font-medium tracking-wide text-primary uppercase">Digitalni Asistent</p>
+        <p className="text-sm font-medium tracking-wide text-primary uppercase">Naplatko</p>
         <h1 className="mt-2 text-2xl font-semibold">Nova lozinka</h1>
 
         {token ? (

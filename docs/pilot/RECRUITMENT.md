@@ -41,7 +41,7 @@ listi (e-mail/WhatsApp) dok ne potvrde. Ne miješati „poslao sam poruku“ sa 
 >
 > Zdravo `<ime>`,
 >
-> pravim Digitalni Asistent — aplikaciju za izdavanje faktura, PRAČUNA i praćenje naplate, namijenjenu
+> pravim Naplatko — aplikaciju za izdavanje faktura, PRAČUNA i praćenje naplate, namijenjenu
 > majstorima i mikro-firmama. Prije objave tražim **12 firmi** koje će je koristiti u stvarnom poslu
 > četiri sedmice i reći mi gdje zapinju.
 >

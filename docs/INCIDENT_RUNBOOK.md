@@ -1,4 +1,4 @@
-# Incident runbook — Digitalni Asistent
+# Incident runbook — Naplatko
 
 > Verzija 1.0 · 13. 11. 2026. · Prati: `STAGING_DEPLOY.md`, `Pre-Deployment_Checklist`, Sentry alarme.
 > Cilj: prvi reaguje 5 minuta — dijagnoza, mitigacija, pa analiza. Ne „popravljati u produkciji“ bez plana.

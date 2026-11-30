@@ -77,9 +77,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.digitalniasistent"
+    namespace "ba.naplatko.app"
     defaultConfig {
-        applicationId "com.digitalniasistent"
+        applicationId "ba.naplatko.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

@@ -40,7 +40,7 @@ export const PRIVACY_SECTIONS: readonly LegalSection[] = [
     title: '1. Ko obrađuje podatke',
     paragraphs: [
       'Rukovalac podacima je <naziv firme>, <adresa>, JIB <JIB>, kontakt <e-mail>.',
-      'Za podatke o kupcima koje firma unosi u aplikaciju, firma je rukovalac, a Digitalni Asistent ' +
+      'Za podatke o kupcima koje firma unosi u aplikaciju, firma je rukovalac, a Naplatko ' +
         'obrađuje te podatke po njenom nalogu kao obrađivač.',
     ],
   },
@@ -162,7 +162,7 @@ export const TERMS_SECTIONS: readonly LegalSection[] = [
     id: 'usluga',
     title: '1. Usluga',
     paragraphs: [
-      'Digitalni Asistent je softver kao usluga (SaaS) za fakturisanje i naplatu za mikro-poduzeća. ' +
+      'Naplatko je softver kao usluga (SaaS) za fakturisanje i naplatu za mikro-poduzeća. ' +
         'Funkcije su opisane u aplikaciji i mogu se mijenjati uz obavijest iz člana 10.',
     ],
   },
