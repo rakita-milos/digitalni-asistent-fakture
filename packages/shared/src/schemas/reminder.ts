@@ -6,8 +6,13 @@ import { z } from 'zod';
  */
 export const REMINDER_PLACEHOLDERS = ['{broj}', '{iznos}', '{rok}', '{firma}'] as const;
 
+/**
+ * Podrazumijevani šablon je **GSM-7 (bez dijakritike)**: č/ć/ž/š/đ nijesu u GSM-7 alfabetu,
+ * pa bi poruka prešla u UCS-2 i segment bio 70 znakova umjesto 160 (dupla cijena po SMS-u).
+ * Vidi `docs/BRAND.md` §5.
+ */
 export const DEFAULT_REMINDER_TEMPLATE =
-  'Poštovani, račun {broj} u iznosu {iznos} dospijeva {rok}. Molimo izmirenje. Hvala, {firma}.';
+  'Postovani, racun {broj} u iznosu {iznos} dospijeva {rok}. Molimo izmirenje. Hvala, {firma}.';
 
 export const MAX_AUTOMATIC_REMINDERS = 4;
 

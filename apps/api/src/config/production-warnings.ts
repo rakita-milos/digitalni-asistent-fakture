@@ -10,6 +10,7 @@ export interface ProductionConfigSnapshot {
   NODE_ENV: string;
   ESIR_MODE: string;
   SMS_PROVIDER: string;
+  MAIL_PROVIDER?: string;
   PUBLIC_API_URL: string;
   WEB_APP_URL: string;
   SENTRY_DSN?: string;
@@ -35,6 +36,9 @@ export function collectProductionWarnings(config: ProductionConfigSnapshot): str
   }
   if (config.SMS_PROVIDER === 'log') {
     warnings.push('SMS_PROVIDER=log — SMS poruke se ne šalju, samo se loguju.');
+  }
+  if ((config.MAIL_PROVIDER ?? 'log').trim() === 'log') {
+    warnings.push('MAIL_PROVIDER=log — e-mail se ne šalje (reset lozinke i faktura e-mailom).');
   }
   if (isLocalhostUrl(config.PUBLIC_API_URL) || isLocalhostUrl(config.WEB_APP_URL)) {
     warnings.push(

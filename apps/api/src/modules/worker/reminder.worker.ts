@@ -2,8 +2,8 @@ import { Injectable, Logger } from '@nestjs/common';
 import { Queue, Worker } from 'bullmq';
 import type { OnModuleDestroy, OnModuleInit } from '@nestjs/common';
 
-import { env } from '../../config/env';
 import { PrismaService } from '../../prisma/prisma.service';
+import { bullConnection } from '../../redis/bull-connection';
 import { AnalyticsService } from '../analytics/analytics.service';
 import { SmsService } from '../auth/sms.service';
 import { formatDate, formatFening, renderTemplate } from '../reminders/reminder-template';
@@ -14,17 +14,6 @@ const SCAN_EVERY_MS = 60_000;
 const BATCH_SIZE = 100;
 
 const SKIP_STATUSES = ['DRAFT', 'CANCELLED', 'PAID'];
-
-function bullConnection(): { host: string; port: number; password?: string; db?: number } {
-  const parsed = new URL(env.REDIS_URL);
-  const db = parsed.pathname.replace('/', '');
-  return {
-    host: parsed.hostname,
-    port: Number(parsed.port || 6379),
-    ...(parsed.password ? { password: parsed.password } : {}),
-    ...(db ? { db: Number(db) } : {}),
-  };
-}
 
 /**
  * Šalje automatske podsjetnike (§7.9): redovi `SCHEDULED` čije je vrijeme došlo.

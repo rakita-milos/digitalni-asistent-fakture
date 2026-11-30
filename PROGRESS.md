@@ -235,6 +235,35 @@ Cilj: kapija se izvršava bez improvizacije kad nalozi i telefoni stignu.
 - [ ] **G12 izvršenje** — čeka Sentry, R2, SMS, staging, keystore i 3 telefona; `preflight` **5/12**
       (5/13 sa `--devices`).
 
+### Lokalna provjera (2026-11-30)
+
+Cilj: dokazati da cijeli stack radi prije nego što stignu nalozi — da „live" ne čeka kod.
+
+- [x] **Stack podignut lokalno** — Docker Desktop, Postgres 16 + Redis 7 (`docker compose up -d`,
+      oba `healthy`), `prisma migrate deploy` (7 migracija, bez pending), `db:seed` (demo firma).
+- [x] **API** — `node dist/main.js` (build `nest build`): `/health` **200**, `database=ok`,
+      `redis=ok`; sve rute mapirane; bez `SENTRY_DSN` samo log upozorenje (očekivano).
+- [x] **Worker** — `node dist/worker.js`: „Worker pokrenut: podsjetnici (60 s) + fiskalni retry
+      (5 min)".
+- [x] **Web** — `next dev`: `/login` **200**, `/privacy` **200**, `/terms` **200**, brend
+      **Naplatko** u HTML-u; zaštićene rute (`/`, `/invoices`) → **307** na `/login` (middleware).
+- [x] **Smoke 8/8** — `staging-smoke.mjs` protiv lokalnog API-ja: health, prijava demo naloga,
+      kupci (1), fakture (50), detalj `2026-0045`, PDF **stream 29.336 B**, draft, izdavanje
+      (`FV2026-0046`, PFR mock). Ukupno **825 ms**.
+- [x] **SMS šablon na GSM-7** — `DEFAULT_REMINDER_TEMPLATE` (shared) i seed šablon bez dijakritike
+      (UCS-2 je prepolovio segment 160 → 70; `docs/BRAND.md` §5); shared testovi **51/51**.
+- [x] **E-mail `http` adapter** — `EmailService` sada ima `http` režim (POST JSON
+      `{from,to,subject,text,html?,attachments?}`, Bearer `MAIL_HTTP_TOKEN`/`MAIL_API_KEY`, prilozi
+      base64 — Resend format); `log` u produkciji i dalje pada. Env: `MAIL_HTTP_URL`,
+      `MAIL_HTTP_TOKEN`, `MAIL_API_KEY`, `MAIL_HTTP_TIMEOUT_MS`. **8 unit testova.**
+      Time je zatvorena jedina kod-rupa iz `docs/RAZJASNJENJE_NALOGA_I_TROSKOVA.md` §3.8.
+- [x] **BullMQ na `rediss://`** — `bullConnection` izdvojen u `redis/bull-connection.ts`; čita
+      `username`, uključuje `tls: {}` za `rediss://` i dekodira lozinku. Upstash/Redis Cloud sada
+      rade bez izmjena u workerima. **5 unit testova**; runbook §7 ažuriran.
+- [ ] **I dalje blokira** — `preflight` **5/12**: nema Sentry DSN, R2 ključeva, SMS provajdera,
+      staging naloga ni keystore-a; fizički uređaji nisu povezani. E-mail provajder (Resend) je
+      dodat na listu naloga — bez njega faktura e-mailom ne ide.
+
 ### Release automatizacija i Docker proba (2026-11-23)
 
 Sve bez korisnikovih naloga: AAB pipeline, keystore tajne, backup/restore i produkcijski image.
@@ -716,8 +745,8 @@ Cilj: pripremiti sve što ne traži korisnike. **Start pilota je blokiran** dok 
 ## Sljedeći korak
 
 Plan daljeg rada: **`PLAN_DALJEG_RADA_v3.md`** (v3.0, 2026-11-23) i `Plan_Daljeg_Rada_v3.docx`;
-v2 (`PLAN_DALJEG_RADA_v2.md`, 16.11.) i v1 (12.11.) su arhiva. Sprintske kapije: **G12 30.11.**
-(CI/APK/integracije/uređaji), **G13 7.12.** (AAB + pravni paket), **G14 11.1.2027.** (pilot).
+v2 (`PLAN_DALJEG_RADA_v2.md`, 16.11.) i v1 (12.11.) su arhiva. Sprintske kapije: **G12 7.12.**
+(CI/APK/integracije/uređaji), **G13 14.12.** (AAB + pravni paket), **G14 18.1.2027.** (pilot).
 Sprint 12B je **završen 23. 11.** (prije roka): pravne stranice, AAB job, staging smoke, screenshotovi
 i osvježen audit — detalji u sekciji „Sprint 12B“. **G14 priprema je takođe završena 23. 11.** —
 detalji u sekciji „Sprint 14 — pilot (priprema)“; start pilota čeka G12/G13, pa G14 ostaje otvoren.

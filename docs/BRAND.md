@@ -69,9 +69,10 @@ Obavezni placeholderi: `{broj}` i `{iznos}` (validacija u
 
 - Brend se **ne** stavlja u tekst poruke — vidi se u pošiljaocu. U tekstu je `{firma}` majstora:
   kupca zanima ko ga zove, ne koja aplikacija.
-- ⚠️ Postojeći `DEFAULT_REMINDER_TEMPLATE` (`reminder.ts`, linija 9) je sa dijakritikom
+- ⚠️ ~~Postojeći `DEFAULT_REMINDER_TEMPLATE` (`reminder.ts`, linija 9) je sa dijakritikom
   („Poštovani, račun …“) → UCS-2. Predlog: zamijeniti ASCII verzijom iz tabele (jedna linija;
-  provjeriti testove u `apps/api/test`).
+  provjeriti testove u `apps/api/test`).~~ **Urađeno 30. 11. 2026:** `DEFAULT_REMINDER_TEMPLATE`
+  i seed šablon su GSM-7 („Postovani, racun …“); shared testovi 51/51.
 
 ## 6. Rename — izvedeno (30. 11. 2026.)
 

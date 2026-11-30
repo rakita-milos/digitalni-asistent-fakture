@@ -5,6 +5,7 @@ import type { OnModuleDestroy, OnModuleInit } from '@nestjs/common';
 import { env } from '../../config/env';
 import { MonitoringService } from '../../common/monitoring/monitoring.service';
 import { PrismaService } from '../../prisma/prisma.service';
+import { bullConnection } from '../../redis/bull-connection';
 import { RedisService } from '../../redis/redis.service';
 import { InvoicesService } from '../invoices/invoices.service';
 import { fiscalRetryDelayMinutes } from './fiscal-backoff';
@@ -13,17 +14,6 @@ import { fiscalAlarmKey, isFiscalAlarmDue } from './fiscal-alarm';
 const QUEUE_NAME = 'fiscal-retry';
 const SCAN_EVERY_MS = 300_000;
 const BATCH_SIZE = 50;
-
-function bullConnection(): { host: string; port: number; password?: string; db?: number } {
-  const parsed = new URL(env.REDIS_URL);
-  const db = parsed.pathname.replace('/', '');
-  return {
-    host: parsed.hostname,
-    port: Number(parsed.port || 6379),
-    ...(parsed.password ? { password: parsed.password } : {}),
-    ...(db ? { db: Number(db) } : {}),
-  };
-}
 
 /**
  * Ponavlja fiskalizaciju za PENDING_FISCAL fakture (§7.5 backoff 1m/5m/15m/1h/6h).

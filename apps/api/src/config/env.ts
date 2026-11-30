@@ -45,9 +45,13 @@ const envSchema = z.object({
   SMS_HTTP_URL: z.union([z.string().url(), z.literal('')]).optional(),
   SMS_HTTP_TOKEN: z.string().optional(),
   SMS_HTTP_TIMEOUT_MS: z.coerce.number().int().min(1000).max(15000).default(5000),
-  /// E-mail: 'log' u razvoju (link se ispiše u log); pravi provajder u Sprintu 10.
+  /// E-mail: 'log' u razvoju (link se ispiše u log); `http` je generički provajder (Resend/SMTP gateway).
   MAIL_PROVIDER: z.string().default('log'),
   MAIL_FROM: z.string().default('Naplatko <no-reply@naplatko.ba>'),
+  MAIL_API_KEY: z.string().optional(),
+  MAIL_HTTP_URL: z.union([z.string().url(), z.literal('')]).optional(),
+  MAIL_HTTP_TOKEN: z.string().optional(),
+  MAIL_HTTP_TIMEOUT_MS: z.coerce.number().int().min(1000).max(30000).default(10000),
   /// Bazni URL web aplikacije — koristi se za linkove u e-mailovima.
   WEB_APP_URL: z.string().url().default('http://localhost:3000'),
   /// Reset lozinke: token važi 30 min, jednokratan je (§21.2).

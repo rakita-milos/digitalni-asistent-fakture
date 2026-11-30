@@ -71,8 +71,9 @@ const ITEM_SEEDS = [
   { name: 'Ostalo', unit: 'kom', priceFening: 1000, taxRateBp: 1700 },
 ];
 
+// GSM-7 (bez dijakritike) — vidi docs/BRAND.md §5; UCS-2 bi prepolovio segment (160 → 70 znakova).
 const REMINDER_TEMPLATE =
-  'Poštovani, račun {broj} u iznosu {iznos} dospijeva {rok}. Molimo izmirenje. Hvala, {firma}.';
+  'Postovani, racun {broj} u iznosu {iznos} dospijeva {rok}. Molimo izmirenje. Hvala, {firma}.';
 
 function divRoundHalfUp(value, divisor) {
   return (value * 2n + divisor) / (divisor * 2n);
