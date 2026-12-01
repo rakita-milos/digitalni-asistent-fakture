@@ -143,8 +143,11 @@ pnpm --filter @digitalni-asistent/mobile start     # Metro
 pnpm --filter @digitalni-asistent/mobile android   # RN na emulator/uređaj
 ```
 
-Mobilni API URL se postavlja **pri build-u**, ne ručnim mijenjanjem koda:
+**Windows, jednim dvoklikom:** `start-local.cmd` podiže Docker (Postgres + Redis), primjenjuje migracije,
+sije demo podatke i pokreće API, worker i web; `start-local.cmd -Stop` ih zaustavlja. Prozor držati
+otvoren dok se testira (zatvaranje zaustavlja servere). Logovi: `.tools\local-logs\`.
 
+Mobilni API URL se postavlja **pri build-u**, ne ručnim mijenjanjem koda:
 ```bash
 DA_API_URL=https://api-staging.<domen> pnpm --filter @digitalni-asistent/mobile config:api
 # za release: pnpm --filter @digitalni-asistent/mobile config:api -- --release

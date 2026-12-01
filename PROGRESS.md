@@ -260,6 +260,11 @@ Cilj: dokazati da cijeli stack radi prije nego što stignu nalozi — da „live
 - [x] **BullMQ na `rediss://`** — `bullConnection` izdvojen u `redis/bull-connection.ts`; čita
       `username`, uključuje `tls: {}` za `rediss://` i dekodira lozinku. Upstash/Redis Cloud sada
       rade bez izmjena u workerima. **5 unit testova**; runbook §7 ažuriran.
+- [x] **Skripta za lokalno pokretanje** — `start-local.ps1` + `start-local.cmd` (dvoklik): Docker
+      engine, Postgres/Redis health, migracije, seed, API build, API + worker + web; `-Stop` gasi
+      procese (pid fajl + `netstat`), prozor držati otvoren dok se testira. Provjereno 1. 12.:
+      API se digao, `/login` 200, worker „pokrenut“; logovi u `.tools\local-logs\`. Uz to README
+      dobio uputstvo, a `start-local.cmd` zaobilazi execution policy (skripte su na Windowsu blokirane).
 - [ ] **I dalje blokira** — `preflight` **5/12**: nema Sentry DSN, R2 ključeva, SMS provajdera,
       staging naloga ni keystore-a; fizički uređaji nisu povezani. E-mail provajder (Resend) je
       dodat na listu naloga — bez njega faktura e-mailom ne ide.
